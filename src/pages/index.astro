@@ -1,6 +1,8 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import '../styles/chooser.css';
+
+const base = import.meta.env.BASE_URL;
 ---
 
 <Layout
@@ -18,7 +20,7 @@ import '../styles/chooser.css';
     <div class="chooser__grid">
 
       <!-- ============ CONCEPT 01 ============ -->
-      <a href="/soft-warm" class="concept c1" aria-label="View Soft & Warm landing page">
+      <a href={`${base}soft-warm`} class="concept c1" aria-label="View Soft & Warm landing page">
         <div class="concept-label">
           <span>01 · Soft &amp; Warm</span>
           <span class="concept-tag">wellness · spa-like · feminine-leaning</span>
@@ -56,7 +58,7 @@ import '../styles/chooser.css';
       </a>
 
       <!-- ============ CONCEPT 02 ============ -->
-      <a href="/clinical-calm" class="concept c2" aria-label="View Clinical Calm landing page">
+      <a href={`${base}clinical-calm`} class="concept c2" aria-label="View Clinical Calm landing page">
         <div class="concept-label">
           <span>02 · Clinical Calm</span>
           <span class="concept-tag">professional · medical-adjacent · neutral</span>
@@ -94,7 +96,7 @@ import '../styles/chooser.css';
       </a>
 
       <!-- ============ CONCEPT 03 ============ -->
-      <a href="/earthy-grounded" class="concept c3" aria-label="View Earthy Grounded landing page">
+      <a href={`${base}earthy-grounded`} class="concept c3" aria-label="View Earthy Grounded landing page">
         <div class="concept-label">
           <span>03 · Earthy Grounded</span>
           <span class="concept-tag">human · grounding · holistic</span>

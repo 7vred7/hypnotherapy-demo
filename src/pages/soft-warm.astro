@@ -1,6 +1,8 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import '../styles/soft-warm.css';
+
+const base = import.meta.env.BASE_URL;
 ---
 
 <Layout
@@ -12,7 +14,7 @@ import '../styles/soft-warm.css';
 >
   <header class="sw-header">
     <div class="sw-container sw-header__inner">
-      <a href="/" class="sw-logo" aria-label="View all designs">
+      <a href={base} class="sw-logo" aria-label="View all designs">
         Anna Müller<span class="sw-logo__tag">HYPNOTHERAPY</span>
       </a>
       <button class="sw-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" data-sw-toggle>

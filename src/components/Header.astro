@@ -1,6 +1,7 @@
 ---
 import '../styles/header.css';
 
+const base = import.meta.env.BASE_URL;
 const navItems = [
   { href: '#about', label: 'About' },
   { href: '#approach', label: 'Approach' },
@@ -12,7 +13,7 @@ const navItems = [
 
 <header class="site-header">
   <div class="container site-header__inner">
-    <a href="/" class="site-header__brand" aria-label="View all designs">
+    <a href={base} class="site-header__brand" aria-label="View all designs">
       <span class="site-header__brand-mark" aria-hidden="true"></span>
       <span>Anna Müller</span>
     </a>
