@@ -1,0 +1,219 @@
+---
+import Layout from '../layouts/Layout.astro';
+import '../styles/soft-warm.css';
+---
+
+<Layout
+  title="01 Soft & Warm — Hypnotherapy Demo"
+  description="Concept 01 — a warm, wellness-oriented landing page design for a hypnotherapy practice."
+  active="soft"
+  fontHref="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,500;1,400&family=Inter:wght@300;400;500;600&display=swap"
+  bodyClass="theme-soft"
+>
+  <header class="sw-header">
+    <div class="sw-container sw-header__inner">
+      <a href="/" class="sw-logo" aria-label="View all designs">
+        Anna Müller<span class="sw-logo__tag">HYPNOTHERAPY</span>
+      </a>
+      <button class="sw-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" data-sw-toggle>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/>
+        </svg>
+      </button>
+      <nav class="sw-nav" data-sw-nav>
+        <a href="#about">About</a>
+        <a href="#approach">Approach</a>
+        <a href="#sessions">Sessions</a>
+        <a href="#process">How it works</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="sw-btn sw-btn--primary sw-nav__cta">Book a call</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="sw-hero">
+      <div class="sw-container sw-hero__inner">
+        <p class="sw-eyebrow">Certified Hypnotherapist</p>
+        <h1>A quiet space to <em>reconnect</em> with yourself.</h1>
+        <p class="sw-lede">
+          One-on-one hypnotherapy sessions for stress, anxiety, sleep, and inner clarity —
+          held in a warm, private setting, online or in person.
+        </p>
+        <div class="sw-hero__actions">
+          <a href="#contact" class="sw-btn sw-btn--primary">Schedule a session</a>
+          <a href="#process" class="sw-btn sw-btn--text">Learn how it works →</a>
+        </div>
+      </div>
+      <div class="sw-leaf sw-leaf--lg" aria-hidden="true"></div>
+      <div class="sw-leaf sw-leaf--sm" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="sw-about">
+      <div class="sw-container sw-about__grid">
+        <div class="sw-about__copy">
+          <p class="sw-eyebrow">About me</p>
+          <h2>A warm, private space — held with care.</h2>
+          <p>
+            I'm Anna. I work with women and men who want to feel more at ease in their own
+            life — whether that's anxiety, sleep, confidence, or simply reconnecting with
+            yourself after a difficult chapter.
+          </p>
+          <p>
+            My practice draws on certified hypnotherapy training and many years of one-on-one
+            work. Sessions are paced to you, never rushed, and shaped around what you bring.
+          </p>
+          <ul class="sw-credentials">
+            <li>Certified Clinical Hypnotherapist</li>
+            <li>8+ years in private practice</li>
+            <li>Member, professional association</li>
+          </ul>
+        </div>
+        <div class="sw-portrait" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- ============ APPROACH ============ -->
+    <section id="approach" class="sw-approach">
+      <div class="sw-container">
+        <div class="sw-approach__head">
+          <p class="sw-eyebrow">My approach</p>
+          <h2>Held with care. <em>Paced to you.</em></h2>
+          <p class="sw-lede">
+            Hypnotherapy works best when there's space — to feel safe, to not rush, to find
+            what's actually been waiting underneath.
+          </p>
+        </div>
+        <div class="sw-approach__grid">
+          <article class="sw-card">
+            <div class="sw-card__art sw-card__art--1" aria-hidden="true"></div>
+            <h3>Gentle methods</h3>
+            <p>Established hypnotherapy techniques, applied with warmth and discretion. No theatrics.</p>
+          </article>
+          <article class="sw-card">
+            <div class="sw-card__art sw-card__art--2" aria-hidden="true"></div>
+            <h3>Tailored to you</h3>
+            <p>We start with what you'd like to be different, and shape the work around that.</p>
+          </article>
+          <article class="sw-card">
+            <div class="sw-card__art sw-card__art--3" aria-hidden="true"></div>
+            <h3>Quiet &amp; private</h3>
+            <p>Confidential sessions in a calm setting. You stay aware and in control throughout.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SESSIONS / HELP WITH ============ -->
+    <section id="sessions" class="sw-help">
+      <div class="sw-container sw-help__inner">
+        <div>
+          <p class="sw-eyebrow">What I help with</p>
+          <h2>Common reasons people come to see me.</h2>
+          <p class="sw-lede">
+            Don't see yours here? Hypnotherapy supports many concerns — get in touch and
+            we'll talk it through.
+          </p>
+        </div>
+        <ul class="sw-help__list">
+          <li><span>Stress &amp; anxiety</span><small>Persistent worry, tension, racing thoughts.</small></li>
+          <li><span>Sleep difficulties</span><small>Falling asleep, staying asleep, restless nights.</small></li>
+          <li><span>Confidence</span><small>Self-doubt, public speaking, imposter feelings.</small></li>
+          <li><span>Habit change</span><small>Smoking, emotional eating, recurring patterns.</small></li>
+          <li><span>Fears &amp; phobias</span><small>Specific phobias, flying, dental, social.</small></li>
+          <li><span>Inner clarity</span><small>Decision-making, life transitions, reconnecting.</small></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section id="process" class="sw-process">
+      <div class="sw-container">
+        <div class="sw-process__head">
+          <p class="sw-eyebrow">How sessions work</p>
+          <h2>From first conversation to <em>lasting ease.</em></h2>
+        </div>
+        <ol class="sw-process__steps">
+          <li>
+            <span class="sw-step-num">01</span>
+            <h3>A short call</h3>
+            <p>15 minutes, free. We see whether this is the right fit. No pressure.</p>
+          </li>
+          <li>
+            <span class="sw-step-num">02</span>
+            <h3>First session</h3>
+            <p>60–90 minutes. We map what you'd like to change and gently begin the work.</p>
+          </li>
+          <li>
+            <span class="sw-step-num">03</span>
+            <h3>Ongoing sessions</h3>
+            <p>Most clients see meaningful shifts within 3–6 sessions, paced to you.</p>
+          </li>
+          <li>
+            <span class="sw-step-num">04</span>
+            <h3>Integration</h3>
+            <p>Recordings and gentle tools to support change between sessions and beyond.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="sw-contact">
+      <div class="sw-container sw-contact__inner">
+        <div class="sw-contact__copy">
+          <p class="sw-eyebrow">Get in touch</p>
+          <h2>Reach out, gently.</h2>
+          <p>
+            The easiest way to start is a short conversation. Tell me a little about
+            what brings you here — I'll come back to you within 1–2 days.
+          </p>
+          <ul class="sw-contact__list">
+            <li><strong>Email</strong><a href="mailto:hello@example.com">hello@example.com</a></li>
+            <li><strong>Phone</strong><a href="tel:+10000000000">+1 (000) 000-0000</a></li>
+            <li><strong>Hours</strong><span>Mon–Fri, 9am–6pm</span></li>
+          </ul>
+        </div>
+        <form class="sw-form" method="POST" action="/thank-you">
+          <label>Your name<input type="text" name="name" required autocomplete="name" /></label>
+          <label>Email<input type="email" name="email" required autocomplete="email" /></label>
+          <label>What would you like to work on? (optional)<textarea name="message" rows="4"></textarea></label>
+          <button type="submit" class="sw-btn sw-btn--primary">Send message</button>
+          <p class="sw-form__note">Your message is confidential.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="sw-footer">
+    <div class="sw-container sw-footer__inner">
+      <a href="/" class="sw-logo">Anna Müller<span class="sw-logo__tag">HYPNOTHERAPY</span></a>
+      <nav class="sw-footer__nav">
+        <a href="#about">About</a>
+        <a href="#approach">Approach</a>
+        <a href="#sessions">Sessions</a>
+        <a href="#process">How it works</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <small>© {new Date().getFullYear()} Anna Müller · Hypnotherapy is not a substitute for medical care.</small>
+    </div>
+  </footer>
+
+  <script>
+    const t = document.querySelector<HTMLButtonElement>('[data-sw-toggle]');
+    const n = document.querySelector<HTMLElement>('[data-sw-nav]');
+    if (t && n) {
+      t.addEventListener('click', () => {
+        const open = n.classList.toggle('is-open');
+        t.setAttribute('aria-expanded', String(open));
+      });
+      n.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+        n.classList.remove('is-open');
+        t.setAttribute('aria-expanded', 'false');
+      }));
+    }
+  </script>
+</Layout>

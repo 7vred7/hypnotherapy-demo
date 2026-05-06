@@ -1,0 +1,45 @@
+---
+import '../styles/help-with.css';
+
+const items = [
+  { title: 'Anxiety & stress', body: 'Persistent worry, tension, or feeling stuck in fight-or-flight.' },
+  { title: 'Sleep difficulties', body: 'Trouble falling asleep, racing thoughts at night, broken sleep.' },
+  { title: 'Confidence', body: 'Self-doubt, public speaking, performance situations, imposter feelings.' },
+  { title: 'Habit change', body: 'Smoking, nail-biting, emotional eating, screen time, recurring patterns.' },
+  { title: 'Fears & phobias', body: 'Specific phobias, flying, dental anxiety, social fears.' },
+  { title: 'Inner clarity', body: 'Decision-making, life transitions, feeling disconnected from yourself.' },
+];
+---
+
+<section id="help-with" class="help-with" aria-labelledby="help-title">
+  <div class="container">
+    <div class="help-with__head">
+      <div>
+        <span class="section-eyebrow">What I help with</span>
+        <h2 id="help-title" class="section-heading">
+          Common reasons people come to see me.
+        </h2>
+      </div>
+      <p>
+        Not finding yours on this list? Hypnotherapy supports many concerns —
+        get in touch and we can talk it through.
+      </p>
+    </div>
+
+    <ul class="help-with__list">
+      {items.map(item => (
+        <li class="help-with__item">
+          <span class="help-with__check" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </span>
+          <div>
+            <strong>{item.title}</strong>
+            <span>{item.body}</span>
+          </div>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>

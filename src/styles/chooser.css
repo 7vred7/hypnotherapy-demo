@@ -1,0 +1,470 @@
+/* ====================================================
+   CHOOSER PAGE — three-concept preview
+   Dark backdrop, three side-by-side cards
+   ==================================================== */
+.chooser-body {
+  background: #1a1a1a;
+  color: #fff;
+  font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+  min-height: 100vh;
+}
+
+.chooser {
+  padding: 3rem 1.25rem 4rem;
+}
+
+.chooser__head {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+.chooser__head h1 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+.chooser__head p {
+  color: #888;
+  font-size: 0.95rem;
+}
+
+.chooser__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  max-width: 1600px;
+  margin-inline: auto;
+}
+@media (max-width: 1100px) { .chooser__grid { grid-template-columns: 1fr; } }
+
+/* card shell */
+.concept {
+  display: block;
+  background: #fff;
+  color: #111;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  position: relative;
+}
+.concept:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.55);
+}
+
+.concept-label {
+  padding: 14px 20px;
+  background: #0d0d0d;
+  color: #fff;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 500;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Manrope', sans-serif;
+}
+.concept-tag {
+  color: #888;
+  font-size: 11px;
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.browser-bar {
+  background: #f0f0f0;
+  padding: 10px 16px;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  border-bottom: 1px solid #e5e5e5;
+}
+.dot { width: 10px; height: 10px; border-radius: 50%; }
+.dot.r { background: #ff5f57; }
+.dot.y { background: #febc2e; }
+.dot.g { background: #28c840; }
+.url {
+  flex: 1;
+  background: #fff;
+  border-radius: 6px;
+  padding: 4px 12px;
+  margin-left: 12px;
+  font-size: 11px;
+  color: #999;
+  font-family: -apple-system, sans-serif;
+}
+
+.swatch-row {
+  display: flex;
+  padding: 16px 24px;
+  background: #fafafa;
+  gap: 10px;
+  align-items: center;
+  border-top: 1px solid #eee;
+  flex-wrap: wrap;
+}
+.swatch {
+  width: 32px; height: 32px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  flex-shrink: 0;
+}
+.meta {
+  flex: 1;
+  margin-left: 12px;
+  font-size: 11px;
+  color: #555;
+  line-height: 1.5;
+  min-width: 140px;
+  font-family: 'Manrope', sans-serif;
+}
+.meta b { color: #111; font-weight: 600; display: block; margin-bottom: 2px; font-size: 12px; }
+
+.view-cta {
+  width: 100%;
+  margin-top: 0.6rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid #eee;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #1e4d6b;
+  font-family: 'Manrope', sans-serif;
+  display: block;
+  transition: color 0.15s ease;
+}
+.concept:hover .view-cta { color: #000; }
+
+/* ============ CONCEPT 1 — SOFT & WARM ============ */
+.c1 .hero {
+  background: #f5f1ea;
+  padding: 24px 32px 56px;
+  color: #2d2823;
+  font-family: 'Inter', sans-serif;
+  min-height: 460px;
+  position: relative;
+}
+.c1 .nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 56px;
+  font-size: 12px;
+}
+.c1 .logo {
+  font-family: 'Fraunces', serif;
+  font-weight: 400;
+  font-size: 18px;
+  letter-spacing: -0.01em;
+  font-style: italic;
+}
+.c1 .logo-tag {
+  font-style: normal;
+  color: #8b7d6b;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  margin-left: 6px;
+}
+.c1 .nav-links { display: flex; gap: 22px; color: #6b6358; }
+.c1 .nav-cta {
+  background: #2d2823;
+  color: #f5f1ea;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 11px;
+}
+.c1 .eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #8b7d6b;
+  margin-bottom: 18px;
+}
+.c1 h2 {
+  font-family: 'Fraunces', serif;
+  font-weight: 300;
+  font-size: 38px;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  margin-bottom: 18px;
+  max-width: 90%;
+  color: #2d2823;
+}
+.c1 h2 em { font-style: italic; color: #7a8b6f; }
+.c1 .lede {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #5c544a;
+  max-width: 78%;
+  margin-bottom: 28px;
+}
+.c1 .actions { display: flex; gap: 12px; align-items: center; }
+.c1 .btn-primary {
+  background: #2d2823;
+  color: #f5f1ea;
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+}
+.c1 .btn-secondary {
+  color: #2d2823;
+  font-size: 12px;
+  border-bottom: 1px solid #2d2823;
+  padding-bottom: 2px;
+}
+.c1 .leaf {
+  position: absolute;
+  bottom: 24px;
+  right: 32px;
+  width: 130px;
+  height: 130px;
+  background: radial-gradient(circle at 30% 30%, #c5cdb3, #7a8b6f);
+  border-radius: 60% 40% 55% 45% / 50% 60% 40% 50%;
+  opacity: 0.9;
+}
+
+/* ============ CONCEPT 2 — CLINICAL CALM ============ */
+.c2 .hero {
+  background: #fff;
+  padding: 24px 32px 56px;
+  color: #0a1628;
+  font-family: 'Manrope', sans-serif;
+  min-height: 460px;
+  border-bottom: 1px solid #eef2f6;
+  position: relative;
+}
+.c2 .nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 64px;
+  font-size: 12px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #eef2f6;
+}
+.c2 .logo {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: -0.01em;
+  color: #0a1628;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.c2 .logo::before {
+  content: '';
+  width: 18px;
+  height: 18px;
+  background: #1e4d6b;
+  border-radius: 50%;
+  display: inline-block;
+}
+.c2 .nav-links { display: flex; gap: 24px; color: #5a6b7d; font-weight: 500; }
+.c2 .nav-cta {
+  background: #1e4d6b;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+}
+.c2 .badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #f1f5f8;
+  color: #1e4d6b;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 500;
+  margin-bottom: 22px;
+}
+.c2 .badge::before { content: ''; width: 6px; height: 6px; background: #1e4d6b; border-radius: 50%; }
+.c2 h2 {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 600;
+  font-size: 36px;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  margin-bottom: 18px;
+  max-width: 90%;
+  color: #0a1628;
+}
+.c2 h2 .accent { color: #1e4d6b; }
+.c2 .lede {
+  font-size: 14px;
+  line-height: 1.65;
+  color: #5a6b7d;
+  max-width: 78%;
+  margin-bottom: 28px;
+  font-weight: 400;
+}
+.c2 .actions { display: flex; gap: 10px; }
+.c2 .btn-primary {
+  background: #1e4d6b;
+  color: #fff;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.c2 .btn-secondary {
+  border: 1px solid #d6dde4;
+  color: #0a1628;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 500;
+  background: #fff;
+}
+.c2 .geo {
+  position: absolute;
+  bottom: 0; right: 0;
+  width: 200px; height: 180px;
+  background:
+    linear-gradient(135deg, transparent 49%, #1e4d6b 49%, #1e4d6b 51%, transparent 51%) 0 0/30px 30px,
+    #f1f5f8;
+  opacity: 0.4;
+  border-top-left-radius: 200px;
+}
+
+/* ============ CONCEPT 3 — EARTHY GROUNDED ============ */
+.c3 .hero {
+  background: linear-gradient(135deg, #ebe1d3 0%, #e0d2bd 100%);
+  padding: 24px 32px 56px;
+  color: #3a2e22;
+  font-family: 'DM Sans', sans-serif;
+  min-height: 460px;
+  position: relative;
+  overflow: hidden;
+}
+.c3 .nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 50px;
+  font-size: 12px;
+  position: relative;
+  z-index: 2;
+}
+.c3 .logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+  font-size: 22px;
+  letter-spacing: 0.02em;
+  color: #3a2e22;
+}
+.c3 .nav-links { display: flex; gap: 22px; color: #6b5841; font-weight: 400; }
+.c3 .nav-cta {
+  background: transparent;
+  border: 1px solid #b8623a;
+  color: #b8623a;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 500;
+}
+.c3 .eyebrow {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 16px;
+  color: #b8623a;
+  margin-bottom: 14px;
+  position: relative;
+  z-index: 2;
+}
+.c3 h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  margin-bottom: 20px;
+  max-width: 90%;
+  color: #3a2e22;
+  position: relative;
+  z-index: 2;
+}
+.c3 .lede {
+  font-family: 'Lora', serif;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #5a4a37;
+  max-width: 78%;
+  margin-bottom: 30px;
+  position: relative;
+  z-index: 2;
+}
+.c3 .actions { display: flex; gap: 14px; align-items: center; position: relative; z-index: 2; }
+.c3 .btn-primary {
+  background: #b8623a;
+  color: #faf6ef;
+  padding: 12px 24px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+.c3 .btn-secondary {
+  color: #3a2e22;
+  font-style: italic;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 14px;
+  border-bottom: 1px solid #3a2e22;
+  padding-bottom: 1px;
+}
+.c3 .stones {
+  position: absolute;
+  bottom: 30px;
+  right: 40px;
+  width: 160px;
+  height: 80px;
+}
+.c3 .stone {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.7;
+}
+.c3 .s1 { width: 70px; height: 60px; bottom: 0; left: 0; background: #6b5841; }
+.c3 .s2 { width: 50px; height: 40px; bottom: 12px; left: 50px; background: #8a6f4f; }
+.c3 .s3 { width: 35px; height: 28px; bottom: 28px; left: 88px; background: #a08768; }
+.c3 .s4 { width: 22px; height: 18px; bottom: 42px; left: 116px; background: #b89976; }
+
+/* ============ NOTES ============ */
+.chooser__notes {
+  max-width: 1100px;
+  margin: 56px auto 0;
+  padding: 28px 32px;
+  background: #0d0d0d;
+  border-radius: 10px;
+  border: 1px solid #2a2a2a;
+}
+.chooser__notes h3 {
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 14px;
+  color: #ddd;
+  font-weight: 600;
+}
+.chooser__notes p {
+  color: #aaa;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+.chooser__notes strong { color: #fff; }
+.chooser__notes-pick {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #2a2a2a;
+  color: #ddd !important;
+}

@@ -1,0 +1,221 @@
+---
+import Layout from '../layouts/Layout.astro';
+import '../styles/earthy-grounded.css';
+---
+
+<Layout
+  title="03 Earthy Grounded — Hypnotherapy Demo"
+  description="Concept 03 — a holistic, grounded landing page design for a hypnotherapy practice."
+  active="earthy"
+  fontHref="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@300;400;500&family=Lora:wght@400;500&display=swap"
+  bodyClass="theme-earthy"
+>
+  <header class="eg-header">
+    <div class="eg-container eg-header__inner">
+      <a href="/" class="eg-logo" aria-label="View all designs">Anna Müller</a>
+      <button class="eg-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" data-eg-toggle>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/>
+        </svg>
+      </button>
+      <nav class="eg-nav" data-eg-nav>
+        <a href="#about">About</a>
+        <a href="#approach">Approach</a>
+        <a href="#sessions">Sessions</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="eg-btn eg-btn--primary eg-nav__cta">Get in touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="eg-hero">
+      <div class="eg-container eg-hero__inner">
+        <p class="eg-eyebrow">— hypnotherapy &amp; inner work</p>
+        <h1>Find stillness.<br>Move forward with intention.</h1>
+        <p class="eg-lede">
+          Hypnotherapy sessions held with care and presence — a grounded space to work
+          through what holds you back.
+        </p>
+        <div class="eg-hero__actions">
+          <a href="#contact" class="eg-btn eg-btn--primary">Book a session</a>
+          <a href="#approach" class="eg-btn eg-btn--text">Read about my approach</a>
+        </div>
+      </div>
+      <div class="eg-stones" aria-hidden="true">
+        <span class="eg-stone eg-s1"></span>
+        <span class="eg-stone eg-s2"></span>
+        <span class="eg-stone eg-s3"></span>
+        <span class="eg-stone eg-s4"></span>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="eg-about">
+      <div class="eg-container eg-about__grid">
+        <div class="eg-about__copy">
+          <p class="eg-eyebrow">About me</p>
+          <h2>Presence, not performance.</h2>
+          <p>
+            I'm Anna. I work with people who want a thoughtful, grounded approach to change —
+            not a quick fix or a script. Sessions are paced to you, held with care, and
+            shaped around what you bring through the door.
+          </p>
+          <p>
+            My practice draws on certified hypnotherapy training and many years of one-on-one
+            work. Above all, I value presence — yours and mine.
+          </p>
+          <ul class="eg-credentials">
+            <li><span>—</span>Certified Clinical Hypnotherapist</li>
+            <li><span>—</span>8+ years in private practice</li>
+            <li><span>—</span>Member, professional association</li>
+          </ul>
+        </div>
+        <div class="eg-portrait" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- ============ APPROACH ============ -->
+    <section id="approach" class="eg-approach">
+      <div class="eg-container">
+        <div class="eg-approach__head">
+          <p class="eg-eyebrow">My approach</p>
+          <h2>Grounded methods. <em>Held space.</em></h2>
+          <p class="eg-lede">
+            Hypnotherapy works when there's stillness — when both of us slow down enough
+            to listen to what's already there.
+          </p>
+        </div>
+        <div class="eg-approach__grid">
+          <article class="eg-card">
+            <span class="eg-card__num">i.</span>
+            <h3>Held with presence</h3>
+            <p>Sessions are paced to you. I hold space without rushing the work — that's where the change happens.</p>
+          </article>
+          <article class="eg-card">
+            <span class="eg-card__num">ii.</span>
+            <h3>Tailored, not scripted</h3>
+            <p>No one-size-fits-all method. We start with what you're carrying, and shape the work around that.</p>
+          </article>
+          <article class="eg-card">
+            <span class="eg-card__num">iii.</span>
+            <h3>Confidential &amp; clear</h3>
+            <p>Private sessions. Full clarity on what each one involves. You stay aware and in control throughout.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SESSIONS / HELP WITH ============ -->
+    <section id="sessions" class="eg-help">
+      <div class="eg-container">
+        <div class="eg-help__head">
+          <p class="eg-eyebrow">What I help with</p>
+          <h2>Common reasons people come.</h2>
+          <p class="eg-lede">
+            Don't see yours here? Hypnotherapy supports many concerns — reach out and
+            we'll talk it through.
+          </p>
+        </div>
+        <ul class="eg-help__list">
+          <li><strong>Stress &amp; anxiety</strong>Persistent worry, tension, racing thoughts.</li>
+          <li><strong>Sleep difficulties</strong>Falling asleep, staying asleep, restless nights.</li>
+          <li><strong>Confidence</strong>Self-doubt, public speaking, imposter feelings.</li>
+          <li><strong>Habit change</strong>Smoking, emotional eating, recurring patterns.</li>
+          <li><strong>Fears &amp; phobias</strong>Specific phobias, flying, dental, social.</li>
+          <li><strong>Inner clarity</strong>Decision-making, life transitions, reconnecting.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section id="process" class="eg-process">
+      <div class="eg-container">
+        <div class="eg-process__head">
+          <p class="eg-eyebrow">How sessions work</p>
+          <h2>From first conversation to <em>lasting change.</em></h2>
+        </div>
+        <ol class="eg-process__steps">
+          <li>
+            <span class="eg-step-num">i.</span>
+            <h3>A short call</h3>
+            <p>15 minutes, free. We see whether this is the right fit for what you need.</p>
+          </li>
+          <li>
+            <span class="eg-step-num">ii.</span>
+            <h3>First session</h3>
+            <p>60–90 minutes. We map what you'd like to change and begin the work.</p>
+          </li>
+          <li>
+            <span class="eg-step-num">iii.</span>
+            <h3>Ongoing sessions</h3>
+            <p>Most clients see meaningful shifts within 3–6 sessions, paced to suit you.</p>
+          </li>
+          <li>
+            <span class="eg-step-num">iv.</span>
+            <h3>Integration</h3>
+            <p>Tools and recordings to support change between sessions and beyond.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="eg-contact">
+      <div class="eg-container eg-contact__inner">
+        <div class="eg-contact__copy">
+          <p class="eg-eyebrow">Get in touch</p>
+          <h2>Reach out. <em>I'll meet you here.</em></h2>
+          <p>
+            The easiest way to start is a short conversation. Tell me a little about
+            what brings you here. I'll come back to you within 1–2 days.
+          </p>
+          <ul class="eg-contact__list">
+            <li><strong>Email</strong><a href="mailto:hello@example.com">hello@example.com</a></li>
+            <li><strong>Phone</strong><a href="tel:+10000000000">+1 (000) 000-0000</a></li>
+            <li><strong>Hours</strong><span>Mon–Fri, 9am–6pm</span></li>
+          </ul>
+        </div>
+        <form class="eg-form" method="POST" action="/thank-you">
+          <label>Your name<input type="text" name="name" required autocomplete="name" /></label>
+          <label>Email<input type="email" name="email" required autocomplete="email" /></label>
+          <label>What would you like to work on? (optional)<textarea name="message" rows="4"></textarea></label>
+          <button type="submit" class="eg-btn eg-btn--primary">Send message</button>
+          <p class="eg-form__note">Your message is confidential.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="eg-footer">
+    <div class="eg-container eg-footer__inner">
+      <a href="/" class="eg-logo">Anna Müller</a>
+      <nav class="eg-footer__nav">
+        <a href="#about">About</a>
+        <a href="#approach">Approach</a>
+        <a href="#sessions">Sessions</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <small>© {new Date().getFullYear()} Anna Müller · Hypnotherapy is not a substitute for medical care.</small>
+    </div>
+  </footer>
+
+  <script>
+    const t = document.querySelector<HTMLButtonElement>('[data-eg-toggle]');
+    const n = document.querySelector<HTMLElement>('[data-eg-nav]');
+    if (t && n) {
+      t.addEventListener('click', () => {
+        const open = n.classList.toggle('is-open');
+        t.setAttribute('aria-expanded', String(open));
+      });
+      n.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+        n.classList.remove('is-open');
+        t.setAttribute('aria-expanded', 'false');
+      }));
+    }
+  </script>
+</Layout>

@@ -1,0 +1,149 @@
+---
+import Layout from '../layouts/Layout.astro';
+import '../styles/chooser.css';
+---
+
+<Layout
+  title="Hypnotherapy — Three Design Directions"
+  description="Three landing page design directions for a hypnotherapy practice. Pick a direction to view the full landing page."
+  fontHref="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,500;1,400&family=Inter:wght@300;400;500;600&family=Manrope:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@300;400;500&family=DM+Sans:wght@300;400;500&family=Lora:wght@400;500&display=swap"
+  bodyClass="chooser-body"
+>
+  <main id="main" class="chooser">
+    <header class="chooser__head">
+      <h1>Hypnotherapy site — three design directions</h1>
+      <p>Each conveys "trustworthy" through a different aesthetic. Click a card to view the full landing page.</p>
+    </header>
+
+    <div class="chooser__grid">
+
+      <!-- ============ CONCEPT 01 ============ -->
+      <a href="/soft-warm" class="concept c1" aria-label="View Soft & Warm landing page">
+        <div class="concept-label">
+          <span>01 · Soft &amp; Warm</span>
+          <span class="concept-tag">wellness · spa-like · feminine-leaning</span>
+        </div>
+        <div class="browser-bar">
+          <div class="dot r"></div><div class="dot y"></div><div class="dot g"></div>
+          <div class="url">your-practice.com / soft-warm</div>
+        </div>
+        <div class="hero">
+          <div class="nav">
+            <div class="logo">Anna Müller<span class="logo-tag"> HYPNOTHERAPY</span></div>
+            <div class="nav-links"><span>About</span><span>Approach</span><span>Sessions</span><span>Contact</span></div>
+            <div class="nav-cta">Book a call</div>
+          </div>
+          <div class="eyebrow">Certified Hypnotherapist</div>
+          <h2>A quiet space to <em>reconnect</em> with yourself.</h2>
+          <p class="lede">One-on-one hypnotherapy sessions for stress, anxiety, sleep, and inner clarity — held in a warm, private setting, online or in person.</p>
+          <div class="actions">
+            <span class="btn-primary">Schedule a session</span>
+            <span class="btn-secondary">Learn how it works</span>
+          </div>
+          <div class="leaf"></div>
+        </div>
+        <div class="swatch-row">
+          <div class="swatch" style="background:#f5f1ea"></div>
+          <div class="swatch" style="background:#2d2823"></div>
+          <div class="swatch" style="background:#7a8b6f"></div>
+          <div class="swatch" style="background:#8b7d6b"></div>
+          <div class="meta">
+            <b>Fraunces + Inter</b>
+            Cream, charcoal, sage. Italic serif headlines, organic shapes.
+          </div>
+          <span class="view-cta">View full page →</span>
+        </div>
+      </a>
+
+      <!-- ============ CONCEPT 02 ============ -->
+      <a href="/clinical-calm" class="concept c2" aria-label="View Clinical Calm landing page">
+        <div class="concept-label">
+          <span>02 · Clinical Calm</span>
+          <span class="concept-tag">professional · medical-adjacent · neutral</span>
+        </div>
+        <div class="browser-bar">
+          <div class="dot r"></div><div class="dot y"></div><div class="dot g"></div>
+          <div class="url">your-practice.com / clinical-calm</div>
+        </div>
+        <div class="hero">
+          <div class="nav">
+            <div class="logo">Anna Müller</div>
+            <div class="nav-links"><span>About</span><span>Method</span><span>Sessions</span><span>Contact</span></div>
+            <div class="nav-cta">Book Consultation</div>
+          </div>
+          <div class="badge">Accepting new clients</div>
+          <h2>Evidence-based hypnotherapy for <span class="accent">lasting change.</span></h2>
+          <p class="lede">A structured, confidential approach to anxiety, habits, sleep, and performance — grounded in clinical hypnotherapy methods.</p>
+          <div class="actions">
+            <span class="btn-primary">Book free 15-min call</span>
+            <span class="btn-secondary">View approach</span>
+          </div>
+          <div class="geo"></div>
+        </div>
+        <div class="swatch-row">
+          <div class="swatch" style="background:#ffffff; border:1px solid #ddd"></div>
+          <div class="swatch" style="background:#0a1628"></div>
+          <div class="swatch" style="background:#1e4d6b"></div>
+          <div class="swatch" style="background:#f1f5f8"></div>
+          <div class="meta">
+            <b>Manrope (single family)</b>
+            White, deep navy, slate blue. Clean grid, gender-neutral.
+          </div>
+          <span class="view-cta">View full page →</span>
+        </div>
+      </a>
+
+      <!-- ============ CONCEPT 03 ============ -->
+      <a href="/earthy-grounded" class="concept c3" aria-label="View Earthy Grounded landing page">
+        <div class="concept-label">
+          <span>03 · Earthy Grounded</span>
+          <span class="concept-tag">human · grounding · holistic</span>
+        </div>
+        <div class="browser-bar">
+          <div class="dot r"></div><div class="dot y"></div><div class="dot g"></div>
+          <div class="url">your-practice.com / earthy-grounded</div>
+        </div>
+        <div class="hero">
+          <div class="nav">
+            <div class="logo">Anna Müller</div>
+            <div class="nav-links"><span>About</span><span>Approach</span><span>Sessions</span><span>Contact</span></div>
+            <div class="nav-cta">Get in touch</div>
+          </div>
+          <div class="eyebrow">— hypnotherapy &amp; inner work</div>
+          <h2>Find stillness. Move forward with intention.</h2>
+          <p class="lede">Hypnotherapy sessions held with care and presence — a grounded space to work through what holds you back.</p>
+          <div class="actions">
+            <span class="btn-primary">Book a session</span>
+            <span class="btn-secondary">Read about my approach</span>
+          </div>
+          <div class="stones">
+            <div class="stone s1"></div>
+            <div class="stone s2"></div>
+            <div class="stone s3"></div>
+            <div class="stone s4"></div>
+          </div>
+        </div>
+        <div class="swatch-row">
+          <div class="swatch" style="background:#ebe1d3"></div>
+          <div class="swatch" style="background:#3a2e22"></div>
+          <div class="swatch" style="background:#b8623a"></div>
+          <div class="swatch" style="background:#6b5841"></div>
+          <div class="meta">
+            <b>Cormorant + Lora + DM Sans</b>
+            Sand, terracotta, walnut. Mixed serif/sans, holistic.
+          </div>
+          <span class="view-cta">View full page →</span>
+        </div>
+      </a>
+
+    </div>
+
+    <aside class="chooser__notes">
+      <h3>Quick read on the trade-offs</h3>
+      <p><strong>01 Soft &amp; Warm</strong> — strongest for women clients seeking emotional/wellness work. Risk: skews "spa," may feel less serious for clinical issues.</p>
+      <p><strong>02 Clinical Calm</strong> — strongest for trust + professionalism. Works for any audience and any issue type. Risk: can feel cold if not paired with warm photography.</p>
+      <p><strong>03 Earthy Grounded</strong> — strongest for human warmth + holistic positioning. Best if therapist's brand is presence/groundedness. Risk: harder to maintain consistently when editing.</p>
+      <p class="chooser__notes-pick"><strong>For neutral audience + easy editing, Concept 02 is the safest pick.</strong> Single Google Font, minimal decorative shapes, most forgiving of stock photography.</p>
+    </aside>
+  </main>
+</Layout>

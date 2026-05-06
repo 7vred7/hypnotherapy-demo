@@ -1,0 +1,40 @@
+---
+export interface Props {
+  active?: 'soft' | 'clinical' | 'earthy';
+}
+const { active } = Astro.props;
+
+const designs = [
+  { key: 'soft',     num: '01', label: 'Soft & Warm',      href: '/soft-warm' },
+  { key: 'clinical', num: '02', label: 'Clinical Calm',    href: '/clinical-calm' },
+  { key: 'earthy',   num: '03', label: 'Earthy Grounded',  href: '/earthy-grounded' },
+];
+---
+
+<div class="design-picker" role="navigation" aria-label="Design directions">
+  <div class="design-picker__inner">
+    <a href="/" class="design-picker__home" aria-label="View all designs">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M19 12H5"></path>
+        <polyline points="12 19 5 12 12 5"></polyline>
+      </svg>
+      <span>All designs</span>
+    </a>
+    <span class="design-picker__sep" aria-hidden="true">·</span>
+    <span class="design-picker__label">Design ideas:</span>
+    <ul class="design-picker__list">
+      {designs.map(d => (
+        <li>
+          <a
+            href={d.href}
+            class={`design-picker__item${active === d.key ? ' is-active' : ''}`}
+            aria-current={active === d.key ? 'page' : undefined}
+          >
+            <span class="design-picker__num">{d.num}</span>
+            <span class="design-picker__name">{d.label}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</div>

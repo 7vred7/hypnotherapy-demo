@@ -1,0 +1,50 @@
+---
+import '../styles/approach.css';
+
+const cards = [
+  {
+    title: 'Clinical foundation',
+    body: 'Sessions are built on established hypnotherapy methods — not loose suggestion. Each step has a purpose.',
+    icon: 'M12 2 15 8.5 22 9.3 17 14.1 18.2 21 12 17.7 5.8 21 7 14.1 2 9.3 9 8.5z',
+  },
+  {
+    title: 'Tailored to you',
+    body: 'No two clients work the same way. We start with what you want to change, and shape the process around it.',
+    icon: 'M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z',
+  },
+  {
+    title: 'Confidential & paced',
+    body: 'Private, judgement-free space. We move at the pace that feels right, with full clarity on what each session involves.',
+    icon: 'M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z',
+  },
+];
+---
+
+<section id="approach" class="approach" aria-labelledby="approach-title">
+  <div class="container">
+    <div class="approach__head">
+      <span class="section-eyebrow">My approach</span>
+      <h2 id="approach-title" class="section-heading">
+        Grounded methods. Real change.
+      </h2>
+      <p class="section-lede">
+        Hypnotherapy works when it's structured, transparent, and paced to the person.
+        Here's what shapes how I work.
+      </p>
+    </div>
+
+    <div class="approach__grid">
+      {cards.map(card => (
+        <article class="approach__card">
+          <span class="approach__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d={card.icon}></path>
+            </svg>
+          </span>
+          <h3>{card.title}</h3>
+          <p>{card.body}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

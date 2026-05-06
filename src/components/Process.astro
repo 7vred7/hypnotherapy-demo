@@ -1,0 +1,35 @@
+---
+import '../styles/process.css';
+
+const steps = [
+  { num: '01', title: 'Free intro call', body: 'A 15-minute conversation. No commitment. We see if hypnotherapy fits what you need.' },
+  { num: '02', title: 'First session', body: 'We map out what you want to change and start the work — typically 60–90 minutes.' },
+  { num: '03', title: 'Ongoing sessions', body: 'Most clients see meaningful shifts in 3–6 sessions, paced to suit you.' },
+  { num: '04', title: 'Integration', body: 'Tools and recordings to support change between sessions and after we finish.' },
+];
+---
+
+<section id="process" class="process" aria-labelledby="process-title">
+  <div class="container">
+    <div class="process__head">
+      <span class="section-eyebrow">How sessions work</span>
+      <h2 id="process-title" class="section-heading">
+        A clear process, from first call to lasting change.
+      </h2>
+      <p class="section-lede">
+        Sessions are 60–90 minutes, online or in person. You stay aware and in control
+        the whole time — hypnotherapy is a focused state, not loss of awareness.
+      </p>
+    </div>
+
+    <div class="process__steps">
+      {steps.map(step => (
+        <div class="process__step">
+          <div class="process__num">Step {step.num}</div>
+          <h3>{step.title}</h3>
+          <p>{step.body}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

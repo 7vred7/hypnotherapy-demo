@@ -1,0 +1,78 @@
+.process {
+  background: var(--color-ink);
+  color: #fff;
+}
+.process .section-heading,
+.process h3 { color: #fff; }
+.process p { color: rgba(255, 255, 255, 0.7); }
+
+.process .section-eyebrow {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+.process .section-eyebrow::before {
+  background: #7da9c4;
+}
+
+.process__head {
+  margin-bottom: var(--space-block);
+  max-width: 700px;
+}
+
+.process__steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  position: relative;
+}
+
+.process__step {
+  position: relative;
+  padding-top: 2rem;
+}
+.process__step::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.12);
+}
+.process__step::after {
+  content: '';
+  position: absolute;
+  top: -3px;
+  left: 0;
+  width: 28px;
+  height: 5px;
+  background: #7da9c4;
+  border-radius: var(--radius-pill);
+}
+
+.process__num {
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #7da9c4;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+}
+
+.process__step h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.02em;
+}
+
+.process__step p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 980px) {
+  .process__steps { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 540px) {
+  .process__steps { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,77 @@
+.design-picker {
+  background: #0d0d0d;
+  color: #fff;
+  font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 0.78rem;
+  border-bottom: 1px solid #1f1f1f;
+}
+
+.design-picker__inner {
+  max-width: 1100px;
+  margin-inline: auto;
+  padding: 0.6rem 1.5rem;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+
+.design-picker__home {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: #ddd;
+  font-weight: 500;
+  transition: color 0.15s ease;
+}
+.design-picker__home:hover { color: #fff; }
+.design-picker__home svg { width: 14px; height: 14px; }
+
+.design-picker__sep { color: #555; }
+
+.design-picker__label {
+  color: #888;
+  letter-spacing: 0.02em;
+}
+
+.design-picker__list {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 0.25rem;
+  flex-wrap: wrap;
+}
+
+.design-picker__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  color: #aaa;
+  font-weight: 500;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.design-picker__item:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.06);
+}
+.design-picker__item.is-active {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+  cursor: default;
+}
+
+.design-picker__num {
+  font-variant-numeric: tabular-nums;
+  color: #777;
+  font-size: 0.7rem;
+}
+.design-picker__item.is-active .design-picker__num { color: #aaa; }
+
+@media (max-width: 600px) {
+  .design-picker__name { display: none; }
+  .design-picker__inner { gap: 0.5rem; }
+  .design-picker__label { display: none; }
+}

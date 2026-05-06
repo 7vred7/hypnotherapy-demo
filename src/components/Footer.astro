@@ -1,0 +1,27 @@
+---
+import '../styles/footer.css';
+
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <a href="/" class="site-footer__brand">
+      <span class="site-footer__brand-mark" aria-hidden="true"></span>
+      <span>Anna Müller</span>
+    </a>
+
+    <nav class="site-footer__nav" aria-label="Footer">
+      <a href="#about">About</a>
+      <a href="#approach">Approach</a>
+      <a href="#help-with">What I help with</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="site-footer__small container" style="padding-inline:0;">
+      <span>© {year} Anna Müller. All rights reserved.</span>
+      <span>Hypnotherapy is not a substitute for medical or psychiatric care.</span>
+    </div>
+  </div>
+</footer>
